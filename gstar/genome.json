@@ -1,0 +1,208 @@
+{
+  "genome": {
+    "schedules": {
+      "sched_1": {
+        "type": "linear_growth",
+        "params": {
+          "initial": 0.32105107980614794,
+          "final": 0.74181409362805
+        }
+      },
+      "sched_4": {
+        "type": "linear_decay",
+        "params": {
+          "initial": 0.6963216019499693,
+          "final": 0.1571580701350174
+        }
+      },
+      "sched_5": {
+        "type": "sqrt_decay",
+        "params": {
+          "initial": 0.6111577790159415,
+          "final": 0.1516045516860446
+        }
+      },
+      "sched_6": {
+        "type": "sqrt_decay",
+        "params": {
+          "initial": 1.1326768798299955,
+          "final": 0.4974070244785388
+        }
+      },
+      "sched_8": {
+        "type": "linear_decay",
+        "params": {
+          "initial": 0.6963216019499693,
+          "final": 0.2072125229303696
+        }
+      },
+      "sched_9": {
+        "type": "sqrt_decay",
+        "params": {
+          "initial": 0.6111577790159415,
+          "final": 0.1516045516860446
+        }
+      },
+      "sched_10": {
+        "type": "sqrt_decay",
+        "params": {
+          "initial": 1.1326768798299955,
+          "final": 0.4974070244785388
+        }
+      },
+      "sched_3": {
+        "type": "constant",
+        "params": {
+          "value": 0.9642642115012323
+        }
+      },
+      "sched_11": {
+        "type": "linear_growth",
+        "params": {
+          "initial": 0.49661213728097797,
+          "final": 1.025339031146918
+        }
+      },
+      "sched_12": {
+        "type": "sqrt_decay",
+        "params": {
+          "initial": 1.3660787565834613,
+          "final": 0.4214988902266936
+        }
+      },
+      "sched_13": {
+        "type": "linear_decay",
+        "params": {
+          "initial": 0.9017770780581789,
+          "final": 0.26946223181601875
+        }
+      },
+      "sched_0": {
+        "type": "linear_decay",
+        "params": {
+          "initial": 0.6963216019499693,
+          "final": 0.2072125229303696
+        }
+      },
+      "sched_2": {
+        "type": "constant",
+        "params": {
+          "value": 0.6478072270775974
+        }
+      },
+      "sched_7": {
+        "type": "linear_decay",
+        "params": {
+          "initial": 1.2857169658646983,
+          "final": 0.16898885358942034
+        }
+      },
+      "sched_14": {
+        "type": "linear_growth",
+        "params": {
+          "initial": 0.32105107980614794,
+          "final": 0.74181409362805
+        }
+      }
+    },
+    "elite_rule": [
+      [
+        305,
+        6,
+        0,
+        28,
+        0.7,
+        "sched_4"
+      ]
+    ],
+    "middle_rule": [
+      [
+        305,
+        3,
+        0,
+        25,
+        0.05,
+        "sched_13"
+      ],
+      [
+        305,
+        5,
+        0,
+        26,
+        0.22347444991505114,
+        "sched_13"
+      ],
+      [
+        100,
+        26,
+        6,
+        23
+      ],
+      [
+        100,
+        23,
+        25,
+        28
+      ]
+    ],
+    "bottom_rule": [
+      [
+        301,
+        3,
+        0,
+        20,
+        2.0
+      ],
+      [
+        100,
+        20,
+        6,
+        23
+      ],
+      [
+        100,
+        23,
+        4,
+        28
+      ]
+    ],
+    "elite_threshold": 0.05,
+    "middle_threshold": 0.6349101709709047
+  },
+  "metadata": {
+    "timestamp": "20260720_194102",
+    "kind": "proxy_best",
+    "selection_rule": "minimum_proxy_loss_only",
+    "heldout_data_used_for_selection": false,
+    "genome_hash": "f2b106159b54b67d7259545e23ed7e5464626cbf157ccd08317b23216ad825d7",
+    "phenotype_hash": "c027deb91a64f0333e698593e92f52b03ebfa9ae64dcbad5c275594c52c8e993",
+    "proxy_fitness": 2.431348242031528,
+    "proxy_fitness_metric": "equal_weight_mean_plus_0.5std_log10_1p_median_error",
+    "proxy_raw_error_fitness": 619.140884518105,
+    "proxy_per_function": {
+      "F1": 100.02990780607755,
+      "F4": 468.0654964048852,
+      "F9": 901.3675940269668,
+      "F12": 3863.000845271968,
+      "F18": 2582.381463598733,
+      "F23": 2500.0
+    },
+    "proxy_per_function_error": {
+      "F1": 0.02990780607754573,
+      "F4": 68.06549640488521,
+      "F9": 1.367594026966799,
+      "F12": 2663.000845271968,
+      "F18": 782.3814635987328,
+      "F23": 200.0
+    },
+    "proxy_per_function_log_error": {
+      "F1": 0.012798349847088258,
+      "F4": 1.8392611376294996,
+      "F9": 0.374307235650791,
+      "F12": 3.4255343582973974,
+      "F18": 2.8939732910412745,
+      "F23": 2.303196057420489
+    },
+    "proxy_eval_seed": 32
+  }
+}

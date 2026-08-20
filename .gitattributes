@@ -1,0 +1,24 @@
+* text=auto eol=lf
+
+# Preserve byte-stable scientific artifacts and manifests across platforms.
+*.json text eol=lf
+*.in text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+
+*.png binary
+*.dll binary
+*.so binary
+
+# Preserve the immutable generated artifacts byte-for-byte.
+gstar/genome.json -text
+gstar/optimizer.py -text
+
+# Preserve the exact CEC2017 discovery inputs across platforms. Their upstream
+# formatting is retained verbatim, including whitespace significant to hashes.
+cec2017real/code/input_data/* -text -whitespace
+
+# Keep upstream CEC2017 source formatting unchanged.
+cec2017real/code/cec17_test_func.c -whitespace

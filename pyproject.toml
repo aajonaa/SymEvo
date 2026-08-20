@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symevo-discovery"
+version = "0.1.0"
+description = "Evolutionary program search for interpretable symbolic black-box optimizers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "mealpy==3.0.1",
+  "numpy>=1.24,<3",
+]
+
+[project.scripts]
+symevo-discover = "symevo.run:main"
+
+[project.urls]
+Repository = "https://github.com/aajonaa/SymEvo"
+
+[tool.setuptools]
+py-modules = ["discover", "use_gstar"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["symevo*", "gstar*", "cec2017real*"]
+
+[tool.setuptools.package-data]
+gstar = ["genome.json"]
+cec2017real = [
+  "README.md",
+  "code/CMakeLists.txt",
+  "code/*.c",
+  "code/*.dll",
+  "code/*.so",
+  "code/*.dylib",
+  "code/input_data/*.txt",
+]
